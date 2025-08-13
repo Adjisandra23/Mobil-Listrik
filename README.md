@@ -4,9 +4,9 @@
 ![Dashboard Penjualan](/images/Penjualan%20Mobil%20Listrik%20di%20Indonesia%20bck-1.png)
 
 *Perjalanan mobil listrik di Indonesia sedang memasuki babak baru. Sejak awal 2023, penjualannya melesat, mencapai puncak di akhir 2024. Dari yang awalnya hanya 1,3% pangsa pasar di 2023, kini mobil listrik sudah menguasai 5,4% penjualan nasional-lonjakan lebih dari empat kali lipat dalam setahun.
-Di medan persaingan, BYD menjadi raja dengan Denza D9 dan M6 sebagai andalan, sementara Wuling tetap kuat di segmen harga terjangkau. Tahun 2025 diprediksi sedikit melambat di angka 40 ribu unit, mungkin karena tantangan harga, kebijakan, atau keterbatasan infrastruktur. Namun, arah jangka panjang tetap jelas: mobil listrik semakin menjadi pilihan, dan dengan dukungan yang tepat, pertumbuhan ini hanya akan semakin cepat.*
+Di medan persaingan, BYD menjadi raja dengan Denza D9 dan M6 sebagai andalan, sementara Wuling tetap kuat di segmen harga terjangkau. Tahun 2025 diprediksi sedikit melambat di angka 40 ribu unit, mungkin karena tantangan harga, kebijakan, atau keterbatasan infrastruktur. Namun, arah jangka panjang tetap jelas mobil listrik semakin menjadi pilihan, dan dengan dukungan yang tepat, pertumbuhan ini hanya akan semakin cepat.*
 
-## 1. Trend Penjualan Mobil Listrik di Indonesia (2022–2025)
+## 1. Trend Penjualan Mobil Listrik di Indonesia (2022-2025)
 - **Kenaikan signifikan** terlihat mulai pertengahan 2023 hingga akhir 2024.
 - **Lonjakan tertinggi** terjadi sekitar akhir 2024 sebelum penurunan tajam di awal 2025 (mungkin karena faktor musiman, regulasi, atau stok).
 - Meskipun ada fluktuasi, tren jangka panjang menunjukkan pertumbuhan positif.
